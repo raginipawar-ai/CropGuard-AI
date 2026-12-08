@@ -1,0 +1,24 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+*.log
+temp_*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local prediction history
+data/*.db
